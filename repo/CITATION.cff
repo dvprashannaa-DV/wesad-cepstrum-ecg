@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Cepstral Features for ECG-Based Affective State Classification (WESAD)"
+authors:
+  - {family-names: "Yazhini", given-names: "R"}
+  - {family-names: "Madhavh", given-names: "S R K"}
+  - {family-names: "Prashannaa", given-names: "D V"}
+  - {family-names: "Dharun", given-names: "S"}
+  - {family-names: "Haritha", given-names: "H"}
+  - {family-names: "Kumar", given-names: "C Santhosh"}
+preferred-citation:
+  type: conference-paper
+  title: "Improving the Performance of ECG-Based Affective Classification Systems Using Cepstral Features"
+  year: 2026
+  collection-title: "[venue]"
